@@ -1,0 +1,1 @@
+18.4.2018: Smári: Var að setja aðeins upp gagnagrunnin og reyna að skilja hvernig ég ætti að setja upp verkefnið, búa til töflur og setja upp útgáfustýringuna á Github.
